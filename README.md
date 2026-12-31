@@ -34,7 +34,7 @@ Chicago homeowners' property taxes rose $469 million in tax year 2024. Just over
 The standard design gets the sign wrong. Using the actual rate, hikes seem to raise jobs in rate-sensitive counties. Using true Fed surprises, the effect can't be told apart from zero.
 
 **[Food Access in Roseland](https://abdallahdalis.github.io/#flagship)** `R` `Python` `USDA`<br>
-Roseland's food-desert rate is 3.8 times the city average. Led the analysis on a team of 4 for the Chicago Transit Authority. The map is live: click any tract.
+71% of Roseland's census tracts are food deserts, vs. 25% citywide. Led the analysis on a team of 4 for the Chicago Transit Authority. The map is live: click any tract.
 
 **[Medicaid Expansion & Healthcare Pay](https://abdallahdalis.github.io/assets/Medicaid_Healthcare_Labor_Dalis.pdf)** `Stata` `ACS microdata`<br>
 Physicians gained the most in pay after Medicaid expansion (+3.4%). Joint with Josh Cray.
